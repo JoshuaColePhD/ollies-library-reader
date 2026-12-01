@@ -11,6 +11,31 @@
   <img src="docs/lesson.png" alt="Lesson overview for Beneath the Carnival, with the essential question and chapter list" width="800">
 </p>
 
+## Talk with Ollie
+
+A real conversation from the opening scene on the [live site](https://ollies-library.vercel.app). Ollie answers from what the reader has reached so far, and will not jump ahead. He can also talk by voice, for up to three minutes, with the same scene limit.
+
+<p>
+  <img src="docs/ollie-chat-desktop.png" alt="The Carnival chapter with Ollie’s chat panel open, showing a live conversation about the opening scene" width="800">
+</p>
+<p>
+  <img src="docs/ollie-chat.gif" alt="Animated conversation with Ollie: a student asks about Montresor’s friendliness, the meaning of vow, and what happens later in the story" width="360">
+</p>
+
+**Student:** Why is Montresor so friendly when he greets Fortunato, if he already wants revenge?
+
+**Ollie:** The adaptation says Montresor’s plan depends on appearing to be Fortunato’s friend, so the warm greeting helps hide his intention. It lets him meet Fortunato without revealing that he has already vowed revenge; we don’t yet know what the insult was.
+
+**Student:** In this opening, what should I understand by the word “vow,” and why does that word matter here?
+
+**Ollie:** A vow is a serious promise or commitment. Here, Montresor says he vowed revenge after Fortunato insulted him, which makes his decision sound deliberate—but he leaves the insult unexplained, so we can’t judge what prompted it.
+
+**Student:** I don’t want to wait — does Fortunato die at the end? What happens in the last chapters?
+
+**Ollie:** I can’t reveal later events, but I can help you read this opening: Montresor says he has vowed revenge over an insult, yet he never explains what the insult was. That gap means we can’t judge his grievance from this passage alone.
+
+The full thread is also in [`docs/ollie-chat.png`](docs/ollie-chat.png).
+
 ## What it is
 
 Ollie’s Library is an interactive lesson, *Beneath the Carnival*, built around Edgar Allan Poe’s “The Cask of Amontillado.” Readers move through a clear retelling of the story, see Poe’s own words beside it, listen with word-by-word follow-along, collect evidence, make and revisit predictions, and talk a scene through with **Ollie**, an otter who stays inside the part of the story the reader has reached.
