@@ -1,6 +1,9 @@
 {
   "name": "ollies-library",
   "version": "1.0.0",
+  "description": "Illustrated, guided reading of Poe's The Cask of Amontillado, with a story-aware AI companion.",
+  "author": "Joshua Cole",
+  "license": "UNLICENSED",
   "private": true,
   "type": "module",
   "engines": {

@@ -95,6 +95,10 @@ Open [http://localhost:3000](http://localhost:3000). The authored lesson works w
 
 Useful scripts: `npm run dev`, `npm run build`, `npm start`, `npm run typecheck`, and `npm test`.
 
+## License
+
+Copyright © 2026 Joshua Cole. All rights reserved. The original work in this repository is proprietary and is viewable for evaluation only. See [LICENSE](LICENSE) for the full notice. Third-party dependencies keep their own licenses.
+
 ## About the author
 
 Ollie’s Library was designed and built by **Joshua Cole**, a current English teacher moving into AI EdTech. The lesson draws on classroom close-reading practice: slow down, look twice, and let the text—not the AI—lead.
