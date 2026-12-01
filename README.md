@@ -1,49 +1,102 @@
 # Ollie’s Library
 
-Illustrated, guided readings of classic stories. The library holds one lesson, *Beneath the Carnival*, an adaptation of Edgar Allan Poe’s “The Cask of Amontillado” in five chapters. Readers can listen with word-by-word follow-along, collect evidence from Poe’s text, make and revisit predictions, practice, and talk a scene through with Ollie the otter.
+**A guided, illustrated reading of Poe’s *The Cask of Amontillado*, with a story-aware AI companion who helps readers look twice—without spoiling what comes next.**
 
-Progress is saved in the browser. There are no accounts.
+[Try it live](https://ollies-library.vercel.app) · About 20 minutes · 5 chapters
 
-## Local development
+<p>
+  <img src="docs/home.png" alt="Ollie’s Library home page, featuring the illustrated lesson Beneath the Carnival" width="800">
+</p>
+<p>
+  <img src="docs/lesson.png" alt="Lesson overview for Beneath the Carnival, with the essential question and chapter list" width="800">
+</p>
 
-Requires Node 22 or later.
+## What it is
+
+Ollie’s Library is an interactive lesson, *Beneath the Carnival*, built around Edgar Allan Poe’s “The Cask of Amontillado.” Readers move through a clear retelling of the story, see Poe’s own words beside it, listen with word-by-word follow-along, collect evidence, make and revisit predictions, and talk a scene through with **Ollie**, an otter who stays inside the part of the story the reader has reached.
+
+There are no accounts and no grades. Reading progress and notes stay in the current browser.
+
+## Who it’s for
+
+Curious teen and adult readers. No prior knowledge of Poe is required. Teachers and hiring managers can use it as a complete example of a short, self-paced close-reading experience with an AI companion designed for a classroom-like constraint: stay helpful, stay grounded, and never jump ahead.
+
+## Learning design
+
+The lesson is built the way a careful English teacher would pace a short story, not as a chatbot wrapped around a text.
+
+- **One essential question** carries through the reading: *How much can we trust a story when we hear only one person’s side?*
+- **Chapters open in order.** Readers meet five movements—*The Carnival*, *The Lure*, *The Descent*, *The Wall*, and *The Confession*—one scene at a time.
+- **Close reading in two voices.** Each scene pairs a guided retelling with excerpts from Poe, so students can compare the adaptation with the original language.
+- **Checks for understanding.** Short recaps, scene questions, optional practice, and collectible evidence keep attention on what the narrator reveals and what he leaves out.
+- **Predictions that get revisited.** Readers can record a hunch early and return to it as the story changes.
+- **A notebook** holds notes, evidence, and reflections in one place.
+- **After the story**, a short reflection and later review sets (the next day and a week later) ask the reader to think again, not just finish and leave.
+
+The work the lesson practices is explicit: noticing the gap between what a character knows and what the reader knows; following how pride, setting, and repeated details build tension; using textual detail to question a narrator; and considering how trust and pride shape our choices.
+
+## Ollie, the AI tutor
+
+Ollie is a reading companion, not a search engine and not a grader. He can talk in text or, when live voice is configured, by conversation beside the scene.
+
+A few design choices matter more than the model:
+
+- **Spoiler boundaries.** Ollie is only allowed to use the authorized context for the current scene. He is instructed not to reveal later events, even if a reader claims to have finished the story.
+- **Grounded replies.** Live answers are checked so they stay relevant, spoiler-free, and useful for the moment the reader is in. If a written response already covers the question, the app uses that first.
+- **It still works without an API key.** The lesson, narration, practice, and a set of authored replies run on their own. Live chat and voice are opt-in.
+- **Keys stay on the server.** Credentials are never exposed to the browser (`NEXT_PUBLIC_` is not used for secrets).
+- **Chat and voice are limited to the lesson.** Requests must come from the site itself (same-origin checks).
+- **Rate limits in production.** Shared limits use a Redis-backed counter and a hashed identifier; raw IP addresses are not stored. If rate limiting is missing or unavailable in production, live features fall back instead of running unchecked. Local development can use an in-memory limit.
+
+## Tech stack
+
+- **Next.js 15** (App Router) and **React 19**, with TypeScript
+- **Vercel** for hosting
+- **OpenAI**, via the **Vercel AI SDK**, for optional live text chat and realtime voice
+- **Upstash Redis** (REST) for production rate limits
+- **Newsreader** and **Atkinson Hyperlegible** for reading and interface typography
+
+Narration audio is prepared ahead of time. Building or deploying the app does not generate new recordings or call paid generation services.
+
+## Project structure
+
+```
+app/                 Library home, lesson routes, and tutor/voice APIs
+  lessons/cask-of-amontillado/   Overview, chapters, notebook, after-the-story
+components/          Reader interface, Ollie panel, listen controls
+content/
+  schema.ts          Shared lesson types and a small validator
+  library.ts         The shelf
+  lessons/cask-of-amontillado/   Lesson text, practice, evidence, narration manifest
+lib/                 Progress, review, narration, tutor, and voice logic
+public/lessons/...   Illustrations and prepared recordings
+```
+
+The public routes are `/`, `/lessons/cask-of-amontillado`, chapter pages under that path, plus `/notebook` and `/after-the-story`.
+
+## Local setup
+
+Requires Node.js 22 or later.
 
 ```sh
 npm install
+cp .env.example .env.local
 npm run dev
 ```
 
-Open http://localhost:3000. The app works with no configuration.
-
-## Environment
-
-Copy `.env.example` to `.env.local` and fill in what you need. All variables are server-only.
+Open [http://localhost:3000](http://localhost:3000). The authored lesson works with no configuration. To turn on live chat or voice, add server-only variable names from `.env.example`—never commit real values, and never prefix a credential with `NEXT_PUBLIC_`.
 
 | Feature | Variables |
 | --- | --- |
-| Live text chat | `OPENAI_API_KEY`, `AI_LIVE_ENABLED=true`, optional `AI_MODEL` |
-| Live voice | `OPENAI_API_KEY`, `VOICE_LIVE_ENABLED=true`, `VOICE_SESSION_SECRET`, optional `VOICE_*` settings |
-| Shared rate limits | `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `TUTOR_RATE_LIMIT_SECRET` |
+| Live text chat | `OPENAI_API_KEY`, `AI_LIVE_ENABLED`, optional `AI_MODEL` |
+| Live voice | `OPENAI_API_KEY`, `VOICE_LIVE_ENABLED`, `VOICE_SESSION_SECRET`, optional `VOICE_MODEL`, `VOICE_NAME`, `VOICE_TRANSCRIPTION_MODEL` |
+| Shared rate limits | `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` (or `KV_REST_API_URL` and `KV_REST_API_TOKEN`), plus `TUTOR_RATE_LIMIT_SECRET` |
+| Optional limits | `TUTOR_LIMIT_NAMESPACE`, `TUTOR_DAILY_REQUEST_LIMIT`, `VOICE_DAILY_SESSION_LIMIT` |
 
-Without keys, Ollie replies with written guidance and voice is hidden. In production, live features need the shared rate limits and otherwise fall back; `next dev` on localhost uses in-memory limits.
+Useful scripts: `npm run dev`, `npm run build`, `npm start`, `npm run typecheck`, and `npm test`.
 
-## Scripts
+## About the author
 
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Development server |
-| `npm run build` / `npm run start` | Production build and server |
-| `npm run typecheck` | Generate route types and check TypeScript |
-| `npm test` | Unit tests |
-| `npm run narration:prepare` | Offline narration tool; lists what needs preparing unless given `--generate` |
+Ollie’s Library was designed and built by **Joshua Cole**, a current English teacher moving into AI EdTech. The lesson draws on classroom close-reading practice: slow down, look twice, and let the text—not the AI—lead.
 
-## Layout
-
-- `app/` routes: the shelf, the lesson, and the tutor and voice endpoints
-- `components/` interface
-- `content/schema.ts` shared lesson types and validator; `content/library.ts` the shelf
-- `content/lessons/<lesson>/` text, questions, practice, evidence and narration manifest
-- `public/lessons/<lesson>/` illustrations and recordings
-- `lib/` progress, review, narration, tutor and voice logic (currently bound to the one lesson through `lib/lesson.ts`)
-
-Recordings are prepared ahead of time; nothing is generated during a build.
+The original story is in the public domain. Excerpts follow [The Cask of Amontillado · The Poe Museum](https://poemuseum.org/the-cask-of-amontillado/).
