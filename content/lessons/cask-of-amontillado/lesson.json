@@ -1,0 +1,1777 @@
+{
+  "id": "beneath-the-carnival",
+  "title": "Beneath the Carnival",
+  "subtitle": "An illustrated guided retelling of Edgar Allan Poe's The Cask of Amontillado",
+  "author": "Edgar Allan Poe",
+  "targetAudience": "Curious teen and adult readers; no prior knowledge of Poe needed",
+  "estimatedMinutes": 20,
+  "essentialQuestion": "How much can we trust a story when we hear only one person’s side?",
+  "learningObjectives": [
+    "Notice the gap between what a character knows and what the reader knows.",
+    "Follow how pride, setting, and repeated details build tension.",
+    "Use details from the story to question a narrator’s account.",
+    "Consider how trust and pride shape our own choices."
+  ],
+  "contentVersion": "2.1",
+  "poeSource": {
+    "label": "The Cask of Amontillado · The Poe Museum",
+    "url": "https://poemuseum.org/the-cask-of-amontillado/"
+  },
+  "sections": [
+    {
+      "id": "carnival",
+      "number": 1,
+      "title": "The Carnival",
+      "subtitle": "A smile hides a threat",
+      "hook": "Masked revelers fill the streets as Montresor and Fortunato meet.",
+      "art": "c1-s1-the-insult-contextual-ink.webp",
+      "skill": "Dramatic irony",
+      "warmup": null,
+      "seal": {
+        "title": "Behind the smile",
+        "always": [
+          "1.3-DI-f"
+        ],
+        "teaser": "Next: a rare wine, a rival's name, and a house with no one home."
+      },
+      "deeper": {
+        "explore": "What would you need to know before taking Montresor's side?",
+        "practice": "Claim: the friendly greeting creates dramatic irony. Choose evidence from 1.1 or 1.3 and explain the gap in two sentences.",
+        "apLens": "Montresor speaks to someone: “You, who so well know the nature of my soul.” Before you know who, what does that phrase suggest about how he wants to be heard?"
+      },
+      "slides": [
+        {
+          "id": "1.1",
+          "type": "story",
+          "title": "The vow",
+          "paragraphs": [
+            "By the time Montresor meets Fortunato among carnival crowds, he has already decided to take revenge for an insult he never explains. Yet he greets Fortunato with his usual warmth, knowing that his plan depends on appearing to be a friend.",
+            "Fortunato has been drinking and wears a jester’s striped costume, with bells on his cap. He returns the greeting eagerly as Montresor takes his hand."
+          ],
+          "art": "c1-s1-the-insult-contextual-ink.webp",
+          "artAlt": "Montresor stands in a shadowed archway while carnival lanterns glow behind him.",
+          "skill": "Unreliable narrator",
+          "poe": [
+            "The thousand injuries of Fortunato I had borne as I best could, but when he ventured upon insult I vowed revenge."
+          ],
+          "glosses": [],
+          "questionId": "1.1-UN-a",
+          "clue": null,
+          "prediction": null,
+          "takeaways": [
+            "Montresor makes an accusation without describing the offense.",
+            "Fortunato welcomes Montresor as a friend."
+          ],
+          "supplementalPoe": [
+            "You, who so well know the nature of my soul, will not suppose, however, that I gave utterance to a threat."
+          ],
+          "introduction": "Edgar Allan Poe was an American writer known for stories of fear and obsession. In his short story The Cask of Amontillado, two men meet during carnival, a season of masks and celebrations. Fortunato believes Montresor is his friend. This retelling follows Montresor’s account, with passages from Poe’s original available along the way.",
+          "narrativeLabel": "Guided retelling"
+        },
+        {
+          "id": "1.2",
+          "type": "story",
+          "title": "The rules",
+          "paragraphs": [
+            "Montresor’s idea of revenge has two conditions: he must escape punishment himself, and Fortunato must know who is responsible for his suffering.",
+            "An open quarrel would put Fortunato on his guard, so Montresor needs to choose his moment carefully. Until then, he must keep the conversation easy."
+          ],
+          "art": "c1-s3-the-question-under-the-surface-contextual-ink.webp",
+          "artAlt": "Montresor’s polite smile and watchful eye emerge from darkness while Fortunato turns away, unsuspecting.",
+          "skill": "Planning",
+          "poe": [
+            "I must not only punish but punish with impunity."
+          ],
+          "glosses": [
+            "impunity"
+          ],
+          "questionId": "1.2-DE-a",
+          "clue": null,
+          "prediction": null,
+          "takeaways": [
+            "Montresor sets conditions for the revenge he wants.",
+            "His outward behavior gives Fortunato no warning."
+          ]
+        },
+        {
+          "id": "1.3",
+          "type": "story",
+          "title": "The smile",
+          "paragraphs": [
+            "As they talk, Montresor compliments Fortunato on how well he looks. Fortunato accepts the attention readily, taking Montresor’s pleasure at seeing him as a sign of friendship.",
+            "That pleasure is real, though it comes from the thought of revenge. Having put Fortunato at ease, Montresor is ready to ask a favor."
+          ],
+          "art": "c1-s2-a-cheerful-encounter-contextual-ink.webp",
+          "artAlt": "Montresor and Fortunato greet each other on a wide street among masked revelers at carnival.",
+          "skill": "Dramatic irony",
+          "poe": [
+            "I continued, as was my wont, to smile in his face, and he did not perceive that my smile now was at the thought of his immolation."
+          ],
+          "glosses": [
+            "as was my wont",
+            "immolation"
+          ],
+          "questionId": "1.3-DI-a",
+          "clue": {
+            "id": "clue1",
+            "text": "smile in his face",
+            "concept": "DI",
+            "title": "The friendly smile"
+          },
+          "prediction": {
+            "id": "P1",
+            "phase": "initial"
+          },
+          "takeaways": [
+            "Montresor’s pleasure comes from the thought of revenge.",
+            "Fortunato mistakes that pleasure for a friendly welcome."
+          ],
+          "reflection": {
+            "prompt": "When a friend tells you someone has wronged them, what is your first instinct?",
+            "options": [
+              "Stand beside my friend before asking questions.",
+              "Hear the other person’s account too.",
+              "Ask my friend to walk me through what happened."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "lure",
+      "number": 2,
+      "title": "The Lure",
+      "subtitle": "A rare wine and a wounded ego",
+      "hook": "Montresor draws Fortunato into a conversation about a rare wine and the expertise needed to judge it.",
+      "art": "c2-s1-an-irresistible-offer-contextual-ink.webp",
+      "skill": "Character motivation",
+      "warmup": "1.3-DI-c",
+      "seal": {
+        "title": "Reading the lure",
+        "always": [
+          "1.1-UN-c"
+        ],
+        "teaser": "Next: a cough, a toast to the dead, and a strange family crest."
+      },
+      "deeper": {
+        "explore": "Have you ever been talked into something by someone who acted like they didn't care whether you said yes?",
+        "practice": "Claim: Montresor persuades without commanding. Choose evidence from 2.2 or 2.3 and explain how in two sentences.",
+        "apLens": "Montresor's persuasion is reverse psychology aimed at pride. Name the appeal he's using and the audience belief it depends on."
+      },
+      "slides": [
+        {
+          "id": "2.1",
+          "type": "story",
+          "title": "The offer",
+          "paragraphs": [
+            "Knowing how proud Fortunato is of his judgment of wine, Montresor mentions a cask of Amontillado—a prized Spanish wine he claims to have bought. He says he needs help deciding whether it is genuine. What sounds like a request for a friend’s advice is the first step in his plan.",
+            "Fortunato is astonished that a whole cask, or large barrel, should be available during carnival. Montresor says he paid the full price without consulting him because he feared losing the bargain."
+          ],
+          "art": "c2-s1-an-irresistible-offer-contextual-ink.webp",
+          "artAlt": "At carnival, Fortunato grips his goblet and leans closer as Montresor whispers about the promised rare wine.",
+          "skill": "Manipulation",
+          "poe": [
+            "He prided himself on his connoisseurship in wine."
+          ],
+          "glosses": [
+            "connoisseurship",
+            "motivation"
+          ],
+          "questionId": "2.1-MA-a",
+          "clue": null,
+          "prediction": null,
+          "takeaways": [
+            "Montresor presents a valuable purchase as an unresolved doubt.",
+            "He brings Fortunato's judgment into the conversation."
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "story",
+          "title": "The rival",
+          "paragraphs": [
+            "If Fortunato is too busy, Montresor says, he can ask Luchesi, another judge of wine, to taste the Amontillado instead. Fortunato immediately dismisses the other man’s ability. When Montresor adds that some people consider their judgment equal, Fortunato insists on going to the vaults himself.",
+            "Montresor appears reluctant to take him away from the festivities and warns that the damp underground chambers could worsen his cold. Fortunato brushes aside both objections and takes him by the arm. Eager to prove his superiority, he now urges the very journey Montresor wants him to make."
+          ],
+          "art": "c2-s2-the-name-that-provokes-him-contextual-ink.webp",
+          "artAlt": "Seen from below, Fortunato raises his chin and dismisses the unseen rival with a proud sweep of his hand.",
+          "skill": "Manipulation",
+          "poe": [
+            "And yet some fools will have it that his taste is a match for your own."
+          ],
+          "glosses": [],
+          "questionId": "2.2-MA-a",
+          "clue": {
+            "id": "clue2",
+            "text": "a match for your own",
+            "concept": "MA",
+            "title": "A rival’s name"
+          },
+          "prediction": null,
+          "takeaways": [
+            "Luchesi enters the conversation as a possible rival.",
+            "Fortunato begins urging the journey that Montresor appears to resist."
+          ],
+          "reflection": {
+            "prompt": "Someone questions your expertise. What pulls you most strongly?",
+            "options": [
+              "Showing them what I can do.",
+              "Checking whether their criticism has a point.",
+              "Deciding whether their opinion matters to me."
+            ]
+          }
+        },
+        {
+          "id": "2.3",
+          "type": "story",
+          "title": "The empty house",
+          "paragraphs": [
+            "There are no servants to greet them at Montresor’s house. Earlier, he told them that he would be away until morning and ordered them to stay inside. He knew that once he left, they would slip out to join carnival.",
+            "Montresor hands Fortunato a torch and leads him through the rooms to a winding staircase. Below lie his family’s catacombs, underground burial chambers where wine is also stored. Asking Fortunato to take care on the steps, he begins the descent."
+          ],
+          "art": "c2-s3-into-the-palazzo-contextual-ink.webp",
+          "artAlt": "From high above, two small figures descend the palazzo’s winding stair, leaving the glow of carnival behind.",
+          "skill": "Planning",
+          "poe": [
+            "These orders were sufficient, I well knew, to insure their immediate disappearance, one and all, as soon as my back was turned."
+          ],
+          "glosses": [],
+          "questionId": "2.3-DE-a",
+          "clue": null,
+          "prediction": {
+            "id": "P1",
+            "phase": "revisit",
+            "prompt": "Now that you've seen the offer and Luchesi, how is Montresor getting Fortunato to follow?"
+          },
+          "takeaways": [
+            "The servants' absence follows instructions Montresor gave in advance.",
+            "The route leads from carnival into Montresor's family vaults."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "descent",
+      "number": 3,
+      "title": "The Descent",
+      "subtitle": "The deeper they go, the darker it gets",
+      "hook": "They descend by torchlight, while Fortunato’s cough echoes against the stone.",
+      "art": "c3-s1-the-air-grows-heavy-contextual-ink.webp",
+      "skill": "Setting and symbolism",
+      "warmup": "2.2-MA-e",
+      "seal": {
+        "title": "Following the symbols",
+        "always": [
+          "1.2-DE-d",
+          "2.1-MA-d"
+        ],
+        "teaser": "Next: the torches dim at the end of the passage."
+      },
+      "deeper": {
+        "explore": "Which sensory detail most changes the mood as the story moves from carnival into the catacombs?",
+        "practice": "Claim: the crest complicates the idea of a clean victory. Use the motto or the clue and explain in two sentences.",
+        "apLens": "Montresor reports the toast and trowel as if proud of his wit. What does choosing to include them tell you about the image he's building for his listener?"
+      },
+      "slides": [
+        {
+          "id": "3.1",
+          "type": "story",
+          "title": "The nitre",
+          "paragraphs": [
+            "At the foot of the stairs, Fortunato asks for the wine, but Montresor says it lies farther on. He points to the nitre, a white mineral crust spreading across the damp walls. Before Fortunato can answer, a fit of coughing stops him.",
+            "Montresor offers to take him back, speaking of his precious health and the people who would miss him. Fortunato refuses to abandon the search for the Amontillado. When he insists that a cough will not kill him, Montresor agrees."
+          ],
+          "art": "c3-s1-the-air-grows-heavy-contextual-ink.webp",
+          "artAlt": "Fortunato coughs beside Montresor’s torch in a damp passage lined with mineral deposits and old bone niches.",
+          "skill": "Dramatic irony",
+          "poe": [
+            "“Come,” I said, with decision, “we will go back; your health is precious.”"
+          ],
+          "glosses": [
+            "nitre",
+            "irony"
+          ],
+          "questionId": "3.1-DI-a",
+          "clue": null,
+          "prediction": null,
+          "takeaways": [
+            "Damp stone, nitre, and coughing change the atmosphere of the journey.",
+            "Fortunato refuses another opportunity to turn back."
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "story",
+          "title": "The toast",
+          "paragraphs": [
+            "Montresor takes a bottle from a row lying in the earth and breaks off its neck. He offers Fortunato a drink, claiming that the wine will protect him from the damp.",
+            "Fortunato drinks, then offers a toast to the dead buried around them. Montresor answers with a wish for Fortunato’s long life, and Fortunato takes his arm again as they walk on."
+          ],
+          "art": "c3-the-toast-contextual-ink-v2.webp",
+          "artAlt": "Fortunato, in his worn makeup and muted crimson motley from carnival, raises a goblet in the catacombs while Montresor watches with a broken bottle.",
+          "skill": "Dramatic irony",
+          "poe": [
+            "“I drink,” he said, “to the buried that repose around us.”",
+            "“And I to your long life.”"
+          ],
+          "glosses": [],
+          "questionId": "3.2-DI-a",
+          "clue": null,
+          "prediction": null,
+          "takeaways": [
+            "The two toasts place the buried dead beside a wish for long life.",
+            "The friendly ritual continues inside the catacombs."
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "story",
+          "title": "The crest",
+          "paragraphs": [
+            "The size of the vaults prompts Fortunato to ask about Montresor’s family. Montresor describes a once-great household and its coat of arms: a golden foot crushing a serpent whose fangs are buried in the heel.",
+            "The family motto means “No one attacks me without punishment.” Fortunato approves, and they continue between walls of piled bones and barrels of wine."
+          ],
+          "art": "c3-s2-the-family-motto-contextual-ink.webp",
+          "artAlt": "Torchlight reveals a family crest showing a golden foot crushing a serpent that bites its heel.",
+          "skill": "Symbolism",
+          "poe": [
+            "Nemo me impune lacessit."
+          ],
+          "glosses": [
+            "Nemo me impune lacessit"
+          ],
+          "questionId": "3.3-SY-a",
+          "clue": {
+            "id": "clue3",
+            "text": "fangs are imbedded in the heel",
+            "concept": "SY",
+            "title": "The wounded heel"
+          },
+          "prediction": null,
+          "supplementalPoe": [
+            "the foot crushes a serpent rampant whose fangs are imbedded in the heel"
+          ],
+          "takeaways": [
+            "The crest shows a crushing foot and a biting serpent together.",
+            "The family motto promises retaliation for an attack."
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "story",
+          "title": "The trowel",
+          "paragraphs": [
+            "After another drink, Fortunato tosses his empty bottle into the air with a gesture Montresor does not recognize. Fortunato takes this as proof that Montresor cannot belong to the Masons, a brotherhood whose members know its secret signs.",
+            "Montresor claims to be a mason himself, playing on the word’s other meaning: a builder. As proof, he draws out a trowel, used to spread mortar. Fortunato steps back at the sight, then dismisses it as a joke and lets Montresor lead him beneath the low arches."
+          ],
+          "art": "c3-the-trowel-contextual-ink-v2.webp",
+          "artAlt": "Montresor reveals a mason’s trowel beneath his cloak while Fortunato recoils among the lower arches.",
+          "skill": "Dramatic irony",
+          "poe": [
+            "“It is this,” I answered, producing a trowel from beneath the folds of my roquelaire."
+          ],
+          "glosses": [
+            "trowel",
+            "roquelaire"
+          ],
+          "questionId": "3.4-DI-a",
+          "clue": null,
+          "prediction": {
+            "id": "P2",
+            "phase": "initial"
+          },
+          "takeaways": [
+            "The word mason shifts between a brotherhood and a building trade.",
+            "Fortunato treats the concealed tool as a joke."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "number": 4,
+      "title": "The Wall",
+      "subtitle": "A trap closes in",
+      "hook": "At the far end of the vaults, Montresor directs Fortunato toward a narrow opening in the stone.",
+      "art": "c4-s1-at-the-final-chamber-contextual-ink.webp",
+      "skill": "Pacing and suspense",
+      "warmup": "3.3-SY-c",
+      "seal": {
+        "title": "Feeling the pace",
+        "always": [
+          "1.3-DI-d",
+          "2.2-MA-c"
+        ],
+        "teaser": "Next: the final words of Montresor’s account."
+      },
+      "deeper": {
+        "explore": "Rewrite Scene 4.2 as one sentence. What's lost?",
+        "practice": "Claim: Montresor acts deliberately, not impulsively. Use two details from different chapters and explain in three sentences.",
+        "apLens": "Montresor repeats Fortunato's plea back to him. How does that repetition change its meaning, and what does it suggest about his attitude?"
+      },
+      "slides": [
+        {
+          "id": "4.1",
+          "type": "story",
+          "title": "The niche",
+          "paragraphs": [
+            "Deep inside the catacombs, their torches struggle to burn. Montresor leads Fortunato to a narrow recess in a stone wall, where a heap of displaced bones lies nearby. He tells him that the Amontillado is inside.",
+            "Still dismissing Luchesi’s judgment, Fortunato steps into the opening and finds solid rock blocking his way. Before he can understand what has happened, Montresor fastens a chain around his waist and locks him to the wall. Even as Montresor withdraws the key, Fortunato continues to ask about the wine."
+          ],
+          "art": "c4-s1-at-the-final-chamber-contextual-ink.webp",
+          "artAlt": "From inside Fortunato’s recess, a taut chain crosses the foreground while Montresor prepares bricks beyond the opening.",
+          "skill": "Planning",
+          "poe": [
+            "A moment more and I had fettered him to the granite."
+          ],
+          "glosses": [
+            "fettered",
+            "turning point"
+          ],
+          "questionId": "4.1-DE-a",
+          "clue": null,
+          "prediction": {
+            "id": "P2",
+            "phase": "revisit",
+            "prompt": "Now that you've reached the chamber, which reading fits?"
+          },
+          "takeaways": [
+            "The promise of wine brings Fortunato into the narrow recess.",
+            "Montresor secures the chain while Fortunato is still bewildered."
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "story",
+          "title": "Stone by stone",
+          "paragraphs": [
+            "Montresor uncovers building stones and mortar beneath the heap of bones. With the trowel he showed Fortunato, he begins to seal the opening. After the first layer, a low moan comes from inside, which Montresor takes as a sign that his prisoner is becoming sober.",
+            "He lays the second layer, then the third and fourth, until the chain begins to shake violently. Instead of hurrying, he stops and sits on the bones to listen. When the noise subsides, he returns to work, adding the fifth, sixth, and seventh layers until the wall reaches his chest."
+          ],
+          "art": "c4-s2-stone-by-stone-contextual-ink.webp",
+          "artAlt": "Only Montresor’s hands, the trowel and fresh mortar are visible as another brick joins the rising wall.",
+          "skill": "Pacing",
+          "poe": [
+            "I laid the second tier, and the third, and the fourth; and then I heard the furious vibrations of the chain."
+          ],
+          "glosses": [],
+          "questionId": "4.2-PA-a",
+          "clue": {
+            "id": "clue4",
+            "text": "the second tier, and the third, and the fourth",
+            "concept": "PA",
+            "title": "The counted layers"
+          },
+          "prediction": null,
+          "takeaways": [
+            "The counted layers stretch the action out in time.",
+            "Montresor pauses to listen, then resumes the same deliberate work."
+          ]
+        },
+        {
+          "id": "4.3",
+          "type": "story",
+          "title": "Screams",
+          "paragraphs": [
+            "Fortunato’s screams drive Montresor backward. For a moment he hesitates and trembles, drawing his sword and feeling around the opening with it. He then places a hand against the solid stone of the catacombs, reassuring himself before he approaches the wall again.",
+            "Having recovered his composure, Montresor answers the cries with his own. He repeats them, joins them, and finally shouts more loudly than Fortunato. When Fortunato falls silent, Montresor returns to work."
+          ],
+          "art": "c4-the-screams-contextual-ink-v2.webp",
+          "artAlt": "Montresor braces a hand against the new stone wall while answering Fortunato’s cries in the dark catacombs.",
+          "skill": "Unreliable narrator",
+          "poe": [
+            "I re-echoed — I aided — I surpassed them in volume and in strength."
+          ],
+          "glosses": [],
+          "questionId": "4.3-UN-a",
+          "clue": null,
+          "prediction": null,
+          "takeaways": [
+            "Montresor admits a brief loss of composure.",
+            "His forceful response follows an effort to reassure himself."
+          ],
+          "supplementalPoe": [
+            "For a brief moment I hesitated, I trembled."
+          ]
+        },
+        {
+          "id": "4.4",
+          "type": "story",
+          "title": "The last stone",
+          "paragraphs": [
+            "By midnight, only one stone remains to be fitted. Fortunato gives a low laugh and begins to speak as though the whole thing were a joke they will enjoy retelling later. He reminds Montresor that people are waiting for them at home.",
+            "Finally, Fortunato cries, “For the love of God, Montresor!” Montresor repeats the appeal, but receives no reply. He calls Fortunato’s name twice, then drops a torch through the opening. Only the bells on Fortunato’s cap answer.",
+            "Montresor says his heart grows sick, a feeling he immediately attributes to the dampness of the catacombs. He hurries to fit the last stone and seals it with mortar."
+          ],
+          "art": "c4-s3-a-final-appeal-contextual-ink.webp",
+          "artAlt": "A final slit of torchlight narrows as Montresor closes the recess, with one jester bell faintly visible in the darkness.",
+          "skill": "Ambiguity",
+          "poe": [
+            "“For the love of God, Montresor!”",
+            "“Yes,” I said, “for the love of God!”",
+            "My heart grew sick—on account of the dampness of the catacombs."
+          ],
+          "glosses": [],
+          "questionId": "4.4-AM-a",
+          "clue": {
+            "id": "clue5",
+            "text": "My heart grew sick",
+            "concept": "AM",
+            "title": "The sickened heart"
+          },
+          "prediction": {
+            "id": "P3",
+            "phase": "initial"
+          },
+          "takeaways": [
+            "Fortunato's laughter gives way to an appeal and then silence.",
+            "Montresor names a sickened heart and immediately gives it a physical cause."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "confession",
+      "reviewAfterStory": true,
+      "number": 5,
+      "title": "The Confession",
+      "subtitle": "What is the narrator hiding?",
+      "hook": "As Montresor brings his account to a close, fifty years have passed and his listener remains unnamed.",
+      "art": "c5-s1-fifty-years-later-contextual-ink.webp",
+      "skill": "Unreliable narrator",
+      "warmup": "4.2-PA-c",
+      "seal": {
+        "title": "Weighing the narrator",
+        "always": [
+          "1.1-UN-d",
+          "3.3-SY-d",
+          "4.4-AM-c"
+        ],
+        "teaser": null
+      },
+      "deeper": {
+        "explore": "Who might “you” be: a priest, a family member, the reader? How would each change the story's purpose?",
+        "practice": "Make a claim about what Montresor wants us to believe, with one detail from Chapter 1 and one from Chapter 5.",
+        "apLens": "Treat the whole story as Montresor's argument. Who is the audience, what is his purpose, and where does his own evidence undercut him?"
+      },
+      "slides": [
+        {
+          "id": "5.1",
+          "type": "story",
+          "title": "Fifty years later",
+          "paragraphs": [
+            "Montresor covers the new wall with the bones that had concealed the recess. Fifty years later, he says, they remain undisturbed.",
+            "He closes his account with the Latin words “In pace requiescat”: may he rest in peace."
+          ],
+          "art": "c5-s1-fifty-years-later-contextual-ink.webp",
+          "artAlt": "An empty vaulted chamber holds the undisturbed, weathered wall fifty years after the crime.",
+          "skill": "Planning",
+          "poe": [
+            "For the half of a century no mortal has disturbed them.",
+            "In pace requiescat!"
+          ],
+          "glosses": [
+            "retrospective narration",
+            "In pace requiescat"
+          ],
+          "questionId": "5.1-DE-a",
+          "clue": null,
+          "prediction": {
+            "id": "P3",
+            "phase": "revisit",
+            "prompt": "With the sick heart and the blessing in mind, how does Montresor present what he did?"
+          },
+          "takeaways": [
+            "Montresor says the hidden wall has remained undisturbed for fifty years.",
+            "His final blessing leaves his feelings uncertain."
+          ]
+        },
+        {
+          "id": "5.3",
+          "type": "story",
+          "title": "The listener",
+          "paragraphs": [
+            "Although Montresor has described each step of his revenge, he has never explained the insult that supposedly justified it. Fortunato’s side of the story remains unheard.",
+            "His unnamed listener offers no reply. We are left to judge an account in which the man who asks for our trust is also the man who has most to explain."
+          ],
+          "art": "c5-s3-the-reader-becomes-the-judge-contextual-ink.webp",
+          "artAlt": "An elderly Montresor speaks from the far end of a dark table, leaving the viewer to judge his account.",
+          "skill": "Unreliable narrator",
+          "poe": [
+            "You, who so well know the nature of my soul, will not suppose, however, that I gave utterance to a threat."
+          ],
+          "glosses": [
+            "interpretation"
+          ],
+          "questionId": "5.3-UN-a",
+          "clue": null,
+          "prediction": null,
+          "takeaways": [
+            "We hear Montresor’s account, but not his listener’s response.",
+            "Montresor supplies the revenge in detail while withholding the offense."
+          ],
+          "reflection": {
+            "prompt": "When you hear someone recall an old disagreement, what do you pay attention to first?",
+            "options": [
+              "The details of what happened.",
+              "The feelings that have stayed with them.",
+              "The parts of the story they leave out."
+            ]
+          },
+          "narrativeLabel": "A moment to look back"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "DI": {
+      "name": "Dramatic irony",
+      "kind": "term",
+      "definition": "A gap between what the audience knows and what a character understands."
+    },
+    "UN": {
+      "name": "Unreliable narrator",
+      "kind": "term",
+      "definition": "A storyteller whose account gives readers reasons to question its accuracy, fairness, or completeness."
+    },
+    "MA": {
+      "name": "Manipulation",
+      "kind": "term",
+      "definition": "Influencing someone by exploiting their emotions, assumptions, or vulnerabilities."
+    },
+    "DE": {
+      "name": "Planning",
+      "kind": "tracked",
+      "definition": "Evidence that Montresor acted deliberately, not on impulse."
+    },
+    "SY": {
+      "name": "Symbolism",
+      "kind": "term",
+      "definition": "The use of an object, image, or action to suggest meaning beyond its literal role."
+    },
+    "PA": {
+      "name": "Pacing",
+      "kind": "term",
+      "definition": "The speed at which a narrative moves, shaped by detail, repetition, pauses, and summary."
+    },
+    "AM": {
+      "name": "Ambiguity",
+      "kind": "term",
+      "definition": "Room for more than one defensible interpretation when the evidence does not settle the question."
+    }
+  },
+  "glossary": {
+    "motivation": "A desire, belief, or pressure that helps explain a character's choices.",
+    "irony": "A meaningful gap between appearance and reality, words and intention, or expectation and outcome.",
+    "turning point": "A moment that significantly changes a conflict or a character's possibilities.",
+    "retrospective narration": "Telling events after they have happened, from a later point in time.",
+    "interpretation": "An explanation of a text's meaning that connects a claim with specific evidence and reasoning.",
+    "impunity": "Without suffering any consequences.",
+    "as was my wont": "As usual.",
+    "immolation": "Being killed, as if a sacrifice.",
+    "connoisseurship": "Expert knowledge and taste.",
+    "nitre": "A white mineral crust that forms in damp places.",
+    "Nemo me impune lacessit": "Latin: No one attacks me without punishment.",
+    "trowel": "A bricklayer's tool for spreading mortar.",
+    "roquelaire": "A knee-length cloak.",
+    "fettered": "Chained.",
+    "In pace requiescat": "Latin: May he rest in peace."
+  },
+  "items": {
+    "1.1-UN-a": {
+      "concept": "UN",
+      "format": "mc",
+      "retryId": "1.1-UN-b",
+      "prompt": "What does Montresor leave unexplained when he announces his revenge?",
+      "options": [
+        {
+          "text": "Any description of what Fortunato actually did",
+          "correct": true
+        },
+        {
+          "text": "A reason Montresor wants revenge",
+          "correct": false
+        },
+        {
+          "text": "The name of the man who insulted him",
+          "correct": false
+        }
+      ],
+      "feedback": "He gives a motive but no evidence. When a narrator accuses without details, we have reason to hold back judgment.",
+      "term": "UN"
+    },
+    "1.1-UN-b": {
+      "concept": "UN",
+      "format": "tf",
+      "statement": "Montresor tells us exactly what Fortunato's insult was.",
+      "answer": false,
+      "explanation": "He names an insult but never describes it."
+    },
+    "1.1-UN-c": {
+      "concept": "UN",
+      "format": "mc",
+      "prompt": "After this chapter, which question should a careful reader still be asking?",
+      "options": [
+        {
+          "text": "What did Fortunato actually do to deserve this?",
+          "correct": true
+        },
+        {
+          "text": "What does Amontillado taste like?",
+          "correct": false
+        },
+        {
+          "text": "Why is it carnival season?",
+          "correct": false
+        }
+      ],
+      "feedback": "The offer and the journey still do not explain the original accusation. Withholding judgment means asking what evidence is missing."
+    },
+    "1.1-UN-d": {
+      "concept": "UN",
+      "format": "mc",
+      "prompt": "Five chapters later, what do we still not know?",
+      "options": [
+        {
+          "text": "What Fortunato did to deserve this",
+          "correct": true
+        },
+        {
+          "text": "Where Montresor took Fortunato",
+          "correct": false
+        },
+        {
+          "text": "How Montresor concealed the new wall",
+          "correct": false
+        }
+      ],
+      "feedback": "We have details about the journey and the concealment, but Montresor never supplies the original insult."
+    },
+    "1.1-UN-e": {
+      "concept": "UN",
+      "format": "mc",
+      "prompt": "Which detail gives the most reason to doubt Montresor?",
+      "options": [
+        {
+          "text": "The “thousand injuries” are never described",
+          "correct": true
+        },
+        {
+          "text": "He drinks wine with Fortunato",
+          "correct": false
+        },
+        {
+          "text": "He owns a large palazzo",
+          "correct": false
+        }
+      ],
+      "feedback": "An accusation without specific injuries leaves the reader unable to assess its fairness. Confidence cannot fill that gap."
+    },
+    "1.2-DE-a": {
+      "concept": "DE",
+      "format": "mc",
+      "retryId": "1.2-DE-c",
+      "prompt": "What two things does Montresor want his revenge to achieve?",
+      "options": [
+        {
+          "text": "Punish Fortunato without being punished, and make him know who did it",
+          "correct": true
+        },
+        {
+          "text": "Make Fortunato apologize publicly and repay a debt",
+          "correct": false
+        },
+        {
+          "text": "Settle the disagreement and restore their friendship",
+          "correct": false
+        }
+      ],
+      "feedback": "He wants to escape punishment himself and make Fortunato recognize who is taking revenge. Those conditions require him to plan carefully."
+    },
+    "1.2-DE-c": {
+      "concept": "DE",
+      "format": "pick_poe",
+      "prompt": "Which line shows Montresor plans to get away with it?",
+      "options": [
+        {
+          "text": "I must not only punish but punish with impunity.",
+          "correct": true
+        },
+        {
+          "text": "I vowed revenge.",
+          "correct": false
+        },
+        {
+          "text": "smile in his face",
+          "correct": false
+        }
+      ],
+      "feedback": "Impunity means avoiding consequences. The line names his intention to plan beyond the act itself."
+    },
+    "1.2-DE-d": {
+      "concept": "DE",
+      "format": "pick_poe",
+      "prompt": "Montresor brought a trowel under his cloak. Which earlier line does that fit?",
+      "options": [
+        {
+          "text": "I must not only punish but punish with impunity.",
+          "correct": true
+        },
+        {
+          "text": "I vowed revenge.",
+          "correct": false
+        },
+        {
+          "text": "He prided himself on his connoisseurship in wine.",
+          "correct": false
+        }
+      ],
+      "feedback": "A tool concealed in advance fits his earlier concern with carrying out revenge carefully."
+    },
+    "1.2-DE-e": {
+      "concept": "DE",
+      "format": "tf",
+      "statement": "Montresor's revenge was impulsive.",
+      "answer": false,
+      "explanation": "Impunity, the empty house, the trowel, and the chain all show planning."
+    },
+    "1.3-DI-a": {
+      "concept": "DI",
+      "format": "mc",
+      "retryId": "1.3-DI-b",
+      "prompt": "Why does Montresor’s friendly smile feel threatening to us?",
+      "options": [
+        {
+          "text": "The smile hides a plan for revenge",
+          "correct": true
+        },
+        {
+          "text": "Montresor is nervous about the old insult",
+          "correct": false
+        },
+        {
+          "text": "Montresor plans to embarrass him in public",
+          "correct": false
+        }
+      ],
+      "feedback": "Fortunato sees a friend. We see a threat.",
+      "term": "DI"
+    },
+    "1.3-DI-b": {
+      "concept": "DI",
+      "format": "tf",
+      "statement": "Fortunato reads the smile as friendly.",
+      "answer": true,
+      "explanation": "That gap is the dramatic irony."
+    },
+    "1.3-DI-c": {
+      "concept": "DI",
+      "format": "pick_poe",
+      "prompt": "Which line creates a gap between what the reader knows and what Fortunato knows?",
+      "options": [
+        {
+          "text": "he did not perceive that my smile now was at the thought of his immolation",
+          "correct": true
+        },
+        {
+          "text": "The thousand injuries of Fortunato I had borne",
+          "correct": false
+        },
+        {
+          "text": "I must not only punish but punish with impunity.",
+          "correct": false
+        }
+      ],
+      "feedback": "Montresor tells the reader what his smile means while Fortunato sees only a greeting. The difference in knowledge creates dramatic irony."
+    },
+    "1.3-DI-d": {
+      "concept": "DI",
+      "format": "mc",
+      "prompt": "When the jester bells return at the end, what contrast do they recall?",
+      "options": [
+        {
+          "text": "The cheerful greeting concealed a danger the reader knew about",
+          "correct": true
+        },
+        {
+          "text": "Fortunato had forgiven Montresor",
+          "correct": false
+        },
+        {
+          "text": "Carnival had already ended",
+          "correct": false
+        }
+      ],
+      "feedback": "The bells first belong to a cheerful costume. Their final sound recalls how little that greeting revealed of the danger."
+    },
+    "1.3-DI-f": {
+      "concept": "DI",
+      "format": "fill",
+      "sentence": "A gap between what the reader knows and what a character knows is called ___.",
+      "options": [
+        {
+          "text": "dramatic irony",
+          "correct": true
+        },
+        {
+          "text": "foreshadowing",
+          "correct": false
+        },
+        {
+          "text": "tone",
+          "correct": false
+        }
+      ],
+      "feedback": "Dramatic irony depends on a difference in knowledge between the audience and a character."
+    },
+    "2.1-MA-a": {
+      "concept": "MA",
+      "format": "mc",
+      "retryId": "2.1-MA-c",
+      "prompt": "Why is the offer of rare wine likely to interest Fortunato?",
+      "options": [
+        {
+          "text": "It gives him a chance to prove his expertise",
+          "correct": true
+        },
+        {
+          "text": "He wants to apologize for the old insult",
+          "correct": false
+        },
+        {
+          "text": "He hopes to buy the cask and sell it",
+          "correct": false
+        }
+      ],
+      "feedback": "Montresor picks the bait to fit the man."
+    },
+    "2.1-MA-c": {
+      "concept": "MA",
+      "format": "tf",
+      "statement": "Montresor orders Fortunato to taste the wine.",
+      "answer": false,
+      "explanation": "He invites, then pretends to take the offer back."
+    },
+    "2.1-MA-d": {
+      "concept": "MA",
+      "format": "mc",
+      "prompt": "Fortunato refuses to turn back despite the cough. Which trait from Chapter 2 explains it?",
+      "options": [
+        {
+          "text": "Pride in his expertise",
+          "correct": true
+        },
+        {
+          "text": "Fear of Montresor",
+          "correct": false
+        },
+        {
+          "text": "Loyalty to Luchesi",
+          "correct": false
+        }
+      ],
+      "feedback": "His identity as a wine expert makes the promise of Amontillado—and the possibility of a rival judging it—hard to resist."
+    },
+    "2.2-MA-a": {
+      "concept": "MA",
+      "format": "mc",
+      "retryId": "2.2-MA-d",
+      "prompt": "Why does mentioning Luchesi make Fortunato more eager to go?",
+      "options": [
+        {
+          "text": "It makes going feel like defending his reputation",
+          "correct": true
+        },
+        {
+          "text": "It proves the wine has already been tested",
+          "correct": false
+        },
+        {
+          "text": "It warns Fortunato that Luchesi is dangerous",
+          "correct": false
+        }
+      ],
+      "feedback": "Mentioning a rival makes the trip feel like a chance to defend his judgment. Montresor appears to withdraw while Fortunato insists on going.",
+      "term": "MA"
+    },
+    "2.2-MA-c": {
+      "concept": "MA",
+      "format": "mc",
+      "prompt": "What finally got Fortunato into the niche?",
+      "options": [
+        {
+          "text": "His pride, worked on all night",
+          "correct": true
+        },
+        {
+          "text": "Montresor's threats",
+          "correct": false
+        },
+        {
+          "text": "A wrong turn in the dark",
+          "correct": false
+        }
+      ],
+      "feedback": "The invitation and rivalry work on his pride across the journey. Montresor gets cooperation without openly threatening him."
+    },
+    "2.2-MA-d": {
+      "concept": "MA",
+      "format": "match",
+      "prompt": "Match each line to what it does.",
+      "pairs": [
+        {
+          "left": "I'll ask Luchesi",
+          "right": "Challenges his pride"
+        },
+        {
+          "left": "He prided himself on his connoisseurship in wine.",
+          "right": "Shows what he values"
+        },
+        {
+          "left": "orders… to insure their immediate disappearance",
+          "right": "Removes witnesses"
+        }
+      ],
+      "feedback": "The rival challenges pride; connoisseurship identifies a value; arranging the servants’ departure removes witnesses. These are descriptions of each line’s function."
+    },
+    "2.2-MA-e": {
+      "concept": "MA",
+      "format": "odd_one_out",
+      "prompt": "Which is NOT one of Montresor's persuasion moves?",
+      "options": [
+        {
+          "text": "Threatening Fortunato openly",
+          "correct": true
+        },
+        {
+          "text": "Flattering Fortunato's expertise",
+          "correct": false
+        },
+        {
+          "text": "Mentioning a rival",
+          "correct": false
+        }
+      ],
+      "feedback": "He hides his intention behind an invitation, flattery, and rivalry. An open threat would reveal the danger he is concealing."
+    },
+    "2.2-MA-f": {
+      "concept": "MA",
+      "format": "fill",
+      "sentence": "Montresor never ___ Fortunato to follow him; he lets pride do it.",
+      "options": [
+        {
+          "text": "orders",
+          "correct": true
+        },
+        {
+          "text": "flatters",
+          "correct": false
+        },
+        {
+          "text": "invites",
+          "correct": false
+        }
+      ],
+      "feedback": "He invites and flatters rather than ordering. Pride makes the invitation feel like Fortunato’s own decision."
+    },
+    "2.3-DE-a": {
+      "concept": "DE",
+      "format": "mc",
+      "retryId": "2.3-DE-c",
+      "prompt": "What does the empty house tell us about Montresor’s preparations?",
+      "options": [
+        {
+          "text": "He predicted their behavior and planned around it",
+          "correct": true
+        },
+        {
+          "text": "The servants were secretly helping him",
+          "correct": false
+        },
+        {
+          "text": "He forgot to give the servants orders",
+          "correct": false
+        }
+      ],
+      "feedback": "No witnesses. This is “punish with impunity” from Scene 1.2, now in action."
+    },
+    "2.3-DE-c": {
+      "concept": "DE",
+      "format": "odd_one_out",
+      "prompt": "Which detail is NOT evidence of planning?",
+      "options": [
+        {
+          "text": "Fortunato's jester costume",
+          "correct": true
+        },
+        {
+          "text": "The empty house",
+          "correct": false
+        },
+        {
+          "text": "“punish with impunity”",
+          "correct": false
+        }
+      ],
+      "feedback": "The costume fits carnival celebrations. His rule about impunity and his arrangement with the servants are evidence of deliberate planning."
+    },
+    "3.1-DI-a": {
+      "concept": "DI",
+      "format": "mc",
+      "retryId": "3.1-DI-b",
+      "prompt": "Why does Montresor’s concern for Fortunato’s health have a second meaning?",
+      "options": [
+        {
+          "text": "He's offering an exit he knows Fortunato's pride will refuse",
+          "correct": true
+        },
+        {
+          "text": "He's secretly sick and wants to leave himself",
+          "correct": false
+        },
+        {
+          "text": "He wants to keep the Amontillado for himself",
+          "correct": false
+        }
+      ],
+      "feedback": "Same trick as Luchesi: offer to stop, and pride pushes forward. His words say “safety”; his plan says the opposite."
+    },
+    "3.1-DI-b": {
+      "concept": "DI",
+      "format": "tf",
+      "statement": "Montresor sincerely wants to take Fortunato home.",
+      "answer": false,
+      "explanation": "He offers because he knows Fortunato will refuse."
+    },
+    "3.2-DI-a": {
+      "concept": "DI",
+      "format": "mc",
+      "retryId": "3.2-DI-c",
+      "prompt": "Why does the toast to Fortunato’s long life sound different to the reader?",
+      "options": [
+        {
+          "text": "He wishes long life to a man he plans to kill",
+          "correct": true
+        },
+        {
+          "text": "He's insulting his own ancestors",
+          "correct": false
+        },
+        {
+          "text": "He's too drunk to know what he's saying",
+          "correct": false
+        }
+      ],
+      "feedback": "Fortunato hears good wishes. We hear a joke at his expense."
+    },
+    "3.2-DI-c": {
+      "concept": "DI",
+      "format": "pick_poe",
+      "prompt": "Which line means one thing to Fortunato and another to us?",
+      "options": [
+        {
+          "text": "And I to your long life.",
+          "correct": true
+        },
+        {
+          "text": "We are below the river's bed.",
+          "correct": false
+        },
+        {
+          "text": "He prided himself on his connoisseurship in wine.",
+          "correct": false
+        }
+      ],
+      "feedback": "Fortunato can hear a friendly wish. The reader hears it against Montresor’s stated intention of revenge."
+    },
+    "3.2-DI-d": {
+      "concept": "DI",
+      "format": "match",
+      "prompt": "“And I to your long life.” Match who hears what.",
+      "pairs": [
+        {
+          "left": "Fortunato hears",
+          "right": "A kind toast"
+        },
+        {
+          "left": "The reader hears",
+          "right": "Cruel irony, given Montresor’s plan"
+        }
+      ],
+      "feedback": "The words sound friendly to Fortunato. Knowledge of the revenge plan changes their effect for the reader."
+    },
+    "3.3-SY-a": {
+      "concept": "SY",
+      "format": "mc",
+      "retryId": "3.3-SY-b",
+      "prompt": "How does the family motto connect to Montresor’s plan?",
+      "options": [
+        {
+          "text": "It promises punishment for anyone who attacks the family",
+          "correct": true
+        },
+        {
+          "text": "It promises forgiveness after an apology",
+          "correct": false
+        },
+        {
+          "text": "It celebrates avoiding a fight",
+          "correct": false
+        }
+      ],
+      "feedback": "The motto treats punishment as the answer to an attack. It echoes the rule Montresor has made for his revenge.",
+      "term": "SY"
+    },
+    "3.3-SY-b": {
+      "concept": "SY",
+      "format": "match",
+      "prompt": "Match each part of the crest to what it can stand for.",
+      "pairs": [
+        {
+          "left": "Golden foot",
+          "right": "Montresor"
+        },
+        {
+          "left": "Serpent",
+          "right": "Whoever wounds the family"
+        },
+        {
+          "left": "Fangs in the heel",
+          "right": "The cost of revenge"
+        }
+      ],
+      "feedback": "This is one supported reading of the emblem: force claims victory, but the biting fangs also suggest injury to the avenger."
+    },
+    "3.3-SY-c": {
+      "concept": "SY",
+      "format": "fill",
+      "sentence": "Montresor's motto means “No one attacks me without ___.”",
+      "options": [
+        {
+          "text": "punishment",
+          "correct": true
+        },
+        {
+          "text": "forgiveness",
+          "correct": false
+        },
+        {
+          "text": "warning",
+          "correct": false
+        }
+      ],
+      "feedback": "The motto makes retaliation a family principle. It promises punishment, not forgiveness."
+    },
+    "3.3-SY-d": {
+      "concept": "SY",
+      "format": "mc",
+      "prompt": "The crest's serpent bites the heel that crushes it. Which ending detail could fit that wound?",
+      "options": [
+        {
+          "text": "“My heart grew sick”",
+          "correct": true
+        },
+        {
+          "text": "Carnival goes on above",
+          "correct": false
+        },
+        {
+          "text": "The servants return in the morning",
+          "correct": false
+        }
+      ],
+      "feedback": "The sickened heart could echo a wound to the avenger. That connection is an interpretation, not proof of remorse."
+    },
+    "3.3-SY-e": {
+      "concept": "SY",
+      "format": "odd_one_out",
+      "prompt": "Which is NOT used as a symbol?",
+      "options": [
+        {
+          "text": "Luchesi's name",
+          "correct": true
+        },
+        {
+          "text": "The family crest",
+          "correct": false
+        },
+        {
+          "text": "The jester's bells",
+          "correct": false
+        }
+      ],
+      "feedback": "In these scenes the rival’s name mainly applies social pressure. The crest and bells invite meanings beyond their immediate roles."
+    },
+    "3.4-DI-a": {
+      "concept": "DI",
+      "format": "mc",
+      "retryId": "3.4-DI-b",
+      "prompt": "What makes Montresor’s answer about being a mason unsettling?",
+      "options": [
+        {
+          "text": "The reader knows Montresor has vowed revenge, while Fortunato treats the tool as a joke",
+          "correct": true
+        },
+        {
+          "text": "The trowel is a gift meant for Fortunato",
+          "correct": false
+        },
+        {
+          "text": "It proves Montresor belongs to the secret society",
+          "correct": false
+        }
+      ],
+      "feedback": "Fortunato treats the tool as a joke. The reader already knows about the vow of revenge, so the same detail can suggest a hidden purpose."
+    },
+    "3.4-DI-b": {
+      "concept": "DI",
+      "format": "tf",
+      "statement": "Fortunato shares the reader’s knowledge of Montresor’s revenge plan.",
+      "answer": false,
+      "explanation": "Montresor has told the reader his vow, but keeps his intentions hidden from Fortunato."
+    },
+    "4.1-DE-a": {
+      "concept": "DE",
+      "format": "mc",
+      "retryId": "4.1-DE-c",
+      "prompt": "How does the sudden chaining connect to Montresor’s earlier behavior?",
+      "options": [
+        {
+          "text": "It puts his planned punishment into action",
+          "correct": true
+        },
+        {
+          "text": "It shows he has abandoned revenge",
+          "correct": false
+        },
+        {
+          "text": "It shows Fortunato already knew the plan",
+          "correct": false
+        }
+      ],
+      "feedback": "The vow, the plan to avoid consequences, the empty house, and the concealed tool lead to this action. Read the sudden chaining alongside that preparation."
+    },
+    "4.1-DE-c": {
+      "concept": "DE",
+      "format": "pick_poe",
+      "prompt": "Which line shows Montresor putting his plan into action?",
+      "options": [
+        {
+          "text": "A moment more and I had fettered him to the granite.",
+          "correct": true
+        },
+        {
+          "text": "I drink to the buried that repose around us.",
+          "correct": false
+        },
+        {
+          "text": "Luchesi cannot tell Amontillado from Sherry.",
+          "correct": false
+        }
+      ],
+      "feedback": "The line describes the moment his revenge becomes physical restraint. Read it alongside the earlier evidence of planning."
+    },
+    "4.2-PA-a": {
+      "concept": "PA",
+      "format": "mc",
+      "retryId": "4.2-PA-b",
+      "prompt": "What effect does counting the layers of stone have on the scene?",
+      "options": [
+        {
+          "text": "It makes us wait through each deliberate step",
+          "correct": true
+        },
+        {
+          "text": "It makes the building seem quick and effortless",
+          "correct": false
+        },
+        {
+          "text": "It explains what Fortunato did to offend Montresor",
+          "correct": false
+        }
+      ],
+      "feedback": "Counting each layer slows the scene down. We wait through the work with Fortunato, aware that the opening is shrinking.",
+      "term": "PA"
+    },
+    "4.2-PA-b": {
+      "concept": "PA",
+      "format": "tf",
+      "statement": "Counting the tiers speeds the scene up.",
+      "answer": false,
+      "explanation": "It slows the reader down."
+    },
+    "4.2-PA-c": {
+      "concept": "PA",
+      "format": "match",
+      "prompt": "Match each line to its effect on pace.",
+      "pairs": [
+        {
+          "left": "the second tier, and the third, and the fourth",
+          "right": "Slows the action"
+        },
+        {
+          "left": "A moment more and I had fettered him",
+          "right": "Speeds the action"
+        }
+      ],
+      "feedback": "Counting separate tiers stretches repeated action; “a moment more” compresses the chaining into a brief interval."
+    },
+    "4.2-PA-d": {
+      "concept": "PA",
+      "format": "pick_poe",
+      "prompt": "Which line slows time down?",
+      "options": [
+        {
+          "text": "I laid the second tier, and the third, and the fourth",
+          "correct": true
+        },
+        {
+          "text": "A moment more and I had fettered him to the granite.",
+          "correct": false
+        },
+        {
+          "text": "In pace requiescat!",
+          "correct": false
+        }
+      ],
+      "feedback": "The separate tiers make the reader wait through the work instead of receiving a quick summary."
+    },
+    "4.3-UN-a": {
+      "concept": "UN",
+      "format": "mc",
+      "retryId": "4.3-UN-b",
+      "prompt": "What does Montresor’s trembling reveal about this moment?",
+      "options": [
+        {
+          "text": "He briefly loses composure, then deliberately regains it",
+          "correct": true
+        },
+        {
+          "text": "He remains completely unshaken throughout",
+          "correct": false
+        },
+        {
+          "text": "His fear makes him abandon the revenge",
+          "correct": false
+        }
+      ],
+      "feedback": "He admits that he hesitates and trembles, then describes reassuring himself and outshouting Fortunato. His account includes a break in control as well as its recovery; neither detail should be omitted."
+    },
+    "4.3-UN-b": {
+      "concept": "UN",
+      "format": "odd_one_out",
+      "prompt": "Which information does Montresor’s account NOT give us?",
+      "options": [
+        {
+          "text": "Fortunato’s own account of the insult",
+          "correct": true
+        },
+        {
+          "text": "How Montresor joined in the screams",
+          "correct": false
+        },
+        {
+          "text": "Montresor’s decision to seek revenge",
+          "correct": false
+        }
+      ],
+      "feedback": "We hear Montresor’s description and his stated intention. Fortunato is never allowed to explain the supposed insult."
+    },
+    "4.4-AM-a": {
+      "concept": "AM",
+      "format": "mc",
+      "retryId": "4.4-AM-b",
+      "prompt": "What can we conclude from Montresor saying his heart grew sick?",
+      "options": [
+        {
+          "text": "It could be guilt he explains away, or just the damp; the text doesn't settle it",
+          "correct": true
+        },
+        {
+          "text": "It proves he feels deep remorse",
+          "correct": false
+        },
+        {
+          "text": "It proves he feels nothing at all",
+          "correct": false
+        }
+      ],
+      "feedback": "He names a feeling, then hands us a physical cause in the same breath. A strong reading says what's possible without claiming proof.",
+      "term": "AM"
+    },
+    "4.4-AM-b": {
+      "concept": "AM",
+      "format": "tf",
+      "statement": "The text proves Montresor felt guilty.",
+      "answer": false,
+      "explanation": "It leaves room for guilt without proving it."
+    },
+    "4.4-AM-c": {
+      "concept": "AM",
+      "format": "mc",
+      "prompt": "Pick the strongest phrasing.",
+      "options": [
+        {
+          "text": "Montresor may feel guilt, though he explains it away",
+          "correct": true
+        },
+        {
+          "text": "Montresor definitely feels guilt",
+          "correct": false
+        },
+        {
+          "text": "Montresor definitely feels nothing",
+          "correct": false
+        }
+      ],
+      "feedback": "“May” recognizes a possible emotional reading while acknowledging that Montresor offers a physical explanation."
+    },
+    "4.4-AM-d": {
+      "concept": "AM",
+      "format": "fill",
+      "sentence": "A line that supports more than one defensible reading is ___.",
+      "options": [
+        {
+          "text": "ambiguous",
+          "correct": true
+        },
+        {
+          "text": "ironic",
+          "correct": false
+        },
+        {
+          "text": "symbolic",
+          "correct": false
+        }
+      ],
+      "feedback": "Ambiguity permits more than one defensible reading when the evidence does not settle the question."
+    },
+    "5.1-DE-a": {
+      "concept": "DE",
+      "format": "mc",
+      "retryId": "5.1-DE-b",
+      "prompt": "Which part of his plan does Montresor’s claim about the undisturbed wall support?",
+      "options": [
+        {
+          "text": "His intention to punish Fortunato without being punished himself",
+          "correct": true
+        },
+        {
+          "text": "He has felt guilty every day since",
+          "correct": false
+        },
+        {
+          "text": "Fortunato’s family forgave him",
+          "correct": false
+        }
+      ],
+      "feedback": "Montresor presents the undisturbed wall as evidence that he escaped consequences. That claim does not establish how he feels about it."
+    },
+    "5.1-DE-b": {
+      "concept": "DE",
+      "format": "tf",
+      "statement": "Montresor says the concealed wall remained undisturbed for fifty years.",
+      "answer": true,
+      "explanation": "That is his report. It does not tell us whether he feels remorse."
+    },
+    "5.2-AM-a": {
+      "concept": "AM",
+      "format": "mc",
+      "retryId": "5.2-AM-d",
+      "prompt": "How can a reader responsibly interpret the blessing after everything Montresor has described?",
+      "options": [
+        {
+          "text": "Either sincere or mocking; a strong reading argues one with evidence",
+          "correct": true
+        },
+        {
+          "text": "It is definitely sincere, so he must be at peace with God",
+          "correct": false
+        },
+        {
+          "text": "It is definitely mocking, so he must feel nothing",
+          "correct": false
+        }
+      ],
+      "feedback": "Same move as “my heart grew sick”: a line that could cut two ways. You decide, and you defend it."
+    },
+    "5.2-AM-d": {
+      "concept": "AM",
+      "format": "odd_one_out",
+      "prompt": "Which line is NOT ambiguous about Montresor's feelings?",
+      "options": [
+        {
+          "text": "I must not only punish but punish with impunity.",
+          "correct": true
+        },
+        {
+          "text": "My heart grew sick",
+          "correct": false
+        },
+        {
+          "text": "In pace requiescat!",
+          "correct": false
+        }
+      ],
+      "feedback": "The rule about impunity directly states an intention. The sickened heart and final blessing leave his emotional attitude unsettled."
+    },
+    "5.3-UN-a": {
+      "concept": "UN",
+      "format": "mc",
+      "retryId": "5.3-UN-b",
+      "prompt": "What gives us a reason to question Montresor’s account?",
+      "options": [
+        {
+          "text": "He describes his revenge but never explains the insult",
+          "correct": true
+        },
+        {
+          "text": "He gives us both sides of the disagreement",
+          "correct": false
+        },
+        {
+          "text": "His final blessing proves that he feels remorse",
+          "correct": false
+        }
+      ],
+      "feedback": "His detailed account of revenge gives us no way to judge the supposed insult. We can question his justification without assuming every event is invented."
+    },
+    "5.3-UN-b": {
+      "concept": "UN",
+      "format": "tf",
+      "statement": "We hear Fortunato's version of the insult.",
+      "answer": false,
+      "explanation": "We hear only Montresor."
+    },
+    "5.3-UN-c": {
+      "concept": "UN",
+      "format": "tf",
+      "statement": "Because Montresor sounds confident, his account must be accurate.",
+      "answer": false,
+      "explanation": "Confidence isn't evidence. He never shows us the insult."
+    }
+  },
+  "predictions": {
+    "P1": {
+      "prompt": "How will Montresor get Fortunato to follow him?",
+      "options": [
+        "By appealing to his pride",
+        "By threatening him",
+        "By offering to settle their quarrel",
+        "Not sure yet"
+      ]
+    },
+    "P2": {
+      "prompt": "What's at the end of the passage?",
+      "options": [
+        "A trap Montresor has prepared",
+        "A chance for Fortunato to escape",
+        "The wine, with their quarrel unresolved",
+        "Not sure yet"
+      ]
+    },
+    "P3": {
+      "prompt": "How will Montresor present all this afterward?",
+      "options": [
+        "With remorse",
+        "As justified revenge",
+        "With mixed signals",
+        "Not sure yet"
+      ]
+    }
+  },
+  "caseFile": [
+    {
+      "concept": "UN",
+      "default": "1.1-UN-e"
+    },
+    {
+      "concept": "DE",
+      "default": "1.2-DE-e"
+    },
+    {
+      "concept": "DI",
+      "default": "3.2-DI-d"
+    },
+    {
+      "concept": "MA",
+      "default": "2.2-MA-f"
+    },
+    {
+      "concept": "SY",
+      "default": "3.3-SY-e"
+    },
+    {
+      "concept": "PA",
+      "default": "4.2-PA-d"
+    },
+    {
+      "concept": "AM",
+      "default": "4.4-AM-d"
+    },
+    {
+      "concept": "UN",
+      "default": "5.3-UN-c"
+    }
+  ],
+  "clueMatch": {
+    "prompt": "Match each clue you collected to the idea it best shows.",
+    "pairs": [
+      {
+        "clueId": "clue1",
+        "concept": "DI"
+      },
+      {
+        "clueId": "clue2",
+        "concept": "MA"
+      },
+      {
+        "clueId": "clue3",
+        "concept": "SY"
+      },
+      {
+        "clueId": "clue4",
+        "concept": "PA"
+      },
+      {
+        "clueId": "clue5",
+        "concept": "AM"
+      }
+    ]
+  },
+  "reflection": {
+    "prompt": "What does Montresor want us to believe? Make a claim, pick one collected clue as evidence, and say what the story leaves unsettled.",
+    "starter": "Montresor wants the reader to believe… One detail that complicates this is…",
+    "showPredictionComparison": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "length": "2–3 sentences",
+    "requirement": "One clue"
+  },
+  "revisits": {
+    "day1": {
+      "unlock": "next_school_day",
+      "size": 5,
+      "defaults": [
+        "1.1-UN-c",
+        "2.2-MA-e",
+        "3.3-SY-c",
+        "4.2-PA-b",
+        "4.4-AM-b"
+      ]
+    },
+    "day7": {
+      "unlock": "plus_7_days",
+      "size": 5,
+      "defaults": [
+        "1.2-DE-d",
+        "3.2-DI-c",
+        "2.1-MA-c",
+        "3.3-SY-b",
+        "5.2-AM-d"
+      ]
+    }
+  }
+}
